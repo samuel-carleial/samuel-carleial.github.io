@@ -23,7 +23,7 @@ parallel_localization    : false
 title                    : "Samuel Carleial Fernandes"
 title_separator          : " "
 name                     : "Samuel Carleial Fernandes"
-description              : ""
+description              : "Researcher & Data Enthusiast | Managing and analyzing scientific projects with R and other tools"
 url                      : "https://samuel-carleial.github.io/" # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "samuel-carleial/samuel-carleial.github.io"
@@ -33,7 +33,7 @@ masthead_title           : # overrides the website title displayed in the masthe
 breadcrumbs              : false # true, false (default)
 words_per_minute         : 200
 comments:
-  provider               : # false (default), "disqus", "discourse", "facebook", "staticman", "staticman_v2", "utterances", "custom"
+  provider               : false # false (default), "disqus", "discourse", "facebook", "staticman", "staticman_v2", "utterances", "custom"
   disqus:
     shortname            : # https://help.disqus.com/customer/portal/articles/466208-what-s-a-shortname-
   discourse:
@@ -45,26 +45,6 @@ comments:
   utterances:
     theme                : # "github-light" (default), "github-dark"
     issue_term           : # "pathname" (default)
-staticman:
-  allowedFields          : # ['name', 'email', 'url', 'message']
-  branch                 : # "master"
-  commitMessage          : # "New comment by {fields.name}"
-  filename               : # comment-{@timestamp}
-  format                 : # "yml"
-  moderation             : # true
-  path                   : # "/_data/comments/{options.slug}" (default)
-  requiredFields         : # ['name', 'email', 'message']
-  transforms:
-    email                : # "md5"
-  generatedFields:
-    date:
-      type               : # "date"
-      options:
-        format           : # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
-  endpoint               : # URL of your own deployment with trailing slash, will fallback to the public instance
-reCaptcha:
-  siteKey                :
-  secret                 :
 atom_feed:
   path                   : # blank (default) uses feed.xml
 search                   : true # true, false (default)
@@ -110,7 +90,7 @@ analytics:
 author:
   name             : "About me"
   avatar           : "/assets/images/me.jpg"
-  bio              : "Data enthusiast | Researcher"
+  bio              : "Researcher | Data enthusiast"
   links:
     - label: "E-mail"
       icon: "fas fa-fw fa-envelope-square"
@@ -134,15 +114,15 @@ author:
 
     - label: "Certificates"
       icon: "fas fa-file"
-      url: "https://github.com/samuel-carleial/samuel-carleial.github.io/blob/master/assets/certificates/"
+      url: "https://samuel-carleial.github.io/assets/certificates/"
 
     - label: "Currículo Lattes"
       icon: "fas fa-user"
-      url: "http://lattes.cnpq.br/0951249566440652"
+      url: "https://busca-cv-lattes.cnpq.br/curriculo/0951249566440652"
 
     - label: "Curriculum Vitae"
       icon: "fas fa-user"
-      url: "https://github.com/samuel-carleial/samuel-carleial.github.io/blob/master/assets/documents/cv_carleial_2025.pdf"
+      url: "https://samuel-carleial.github.io/assets/documents/cv_carleial_2026.pdf"
 
 # Site Footer
 footer:

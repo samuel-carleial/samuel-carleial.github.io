@@ -16,9 +16,9 @@ List of current or previous projects. 📚
 A list of small projects collected after different trainings on data science (<a href="https://tinyurl.com/mr36uy7v">link</a>). Overarching collection of information on data analysis (<a href="https://tinyurl.com/46p9ewrv">link</a>).
 </p>
 
-### Online support of my local community (2026-now)
+### Brasil-em-Konstanz website (2026-now)
 <p style="font-size:15px" align="justify">
-An online platform to connect people, exchange experiences and promote the Brazilian culture in the area where I currently live (<a href="https://brasil-em-konstanz.de/">link</a>). This project started as a hobby, after I identified the necessity to provide my local peers a centralized point of information on different themes related to Brazil. As expats, we need to keep some contact with our roots, music, dance, related events, so (<a href="https://brasil-em-konstanz.de">link</a>) seemed to me as the natural way to reach this goal.
+An online platform to connect people, exchange experiences and promote the Brazilian culture in the area where I currently live. This project started as a hobby, after I identified the necessity to provide my local peers with a centralized point of information on different themes related to Brazil. As expats, we need to keep some contact with our origins, such as by sharing music, dance or Brazilian-related events, so (<a href="https://brasil-em-konstanz.de">brasil-em-konstanz.de</a>) seemed to me as the natural way to reach this goal.
 </p>
 
 ### DNA methylation related with mental disorders (2021)

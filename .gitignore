@@ -1,3 +1,4 @@
+# User-defined
 .Rproj.user
 .Rhistory
 .RData
@@ -5,3 +6,25 @@
 .README
 .~lock.MANUAL.odt#
 MANUAL.odt
+
+
+# Jekyll build output
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# Bundler
+.bundle/
+vendor/
+
+# LibreOffice / office lock files
+.~lock.*#
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Editors
+*.swp
+*~
